@@ -1,0 +1,12 @@
+{
+  "oos_start": "2025-01-01",
+  "cost_bps": 10.0,
+  "sharpe_keep": 0.25,
+  "t_keep": 1.0,
+  "n_rows": 89468,
+  "n_symbols": 100,
+  "n_keep": 0,
+  "n_kill": 3,
+  "date_min": "2023-05-03",
+  "date_max": "2026-11-25"
+}
