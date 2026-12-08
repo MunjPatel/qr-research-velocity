@@ -11,6 +11,9 @@ streamlit run app/dashboard.py
 pytest tests -q
 ```
 
+## Live demo
+
+[https://keep-kill-scoreboard.streamlit.app/](https://keep-kill-scoreboard.streamlit.app/)
 Uses the shared Databento price cache when present; otherwise place `prices.parquet` under `data/cache/`. Read `outputs/RESEARCH_MEMO.md` for the scoreboard (all three killed in the published run).
 
 ## Sources
